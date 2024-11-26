@@ -1,6 +1,13 @@
 ## Obtaining:
-It can be commonly found in chests generated within almost overworld dungeons. 
+It can be commonly found in chests generated within almost overworld dungeons.
+
+When you're equipped with the Ring of Seven Curses and meet the following conditions:
+- The target belongs to the **Monster** class
+- The target is located in the **Overworld Cave** with the height less than **Zero**
+
+then there is a probability of (**3% + LootingLevel * 1.5%**) dropping this item.
 
 ## Uses:
-Fragment of the Earth can alleviate the pain of not being able to find the heart of the earth.
-In addition, it can restore Enigmatic Amulet to Unwitnessed Amulet.
+Fragment of the Earth can alleviate the pain of not being able to find the **Heart of the Earth**.
+
+In addition, it can restore **Enigmatic Amulet** to **Unwitnessed Amulet**.
