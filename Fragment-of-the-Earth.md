@@ -1,5 +1,5 @@
 ## Obtaining:
-It can be commonly found in chests generated within almost overworld dungeons.
+It can be commonly found in chests generated within almost overworld dungeons, or purchased from wandering merchants with emeralds.
 
 When you're equipped with the Ring of Seven Curses and meet the following conditions:
 - The target belongs to the **Monster** class
